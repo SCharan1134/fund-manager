@@ -1,0 +1,353 @@
+{
+ "started": "2026-12-27",
+ "last_day": "2026-12-24",
+ "last_review": "2026-12-27",
+ "capital": 15000.0,
+ "index_start": null,
+ "books": {
+  "agent": {
+   "cash": 14999.9887377,
+   "positions": {},
+   "orders": [
+    {
+     "side": "BUY",
+     "symbol": "ATHERENERG",
+     "created": "2026-12-27",
+     "why": "First quarterly profit (₹1.26 crore, against a ₹154 crore loss a year earlier), and Hero MotoCorp has been raising its stake. Already up a lot, so expect big swings.",
+     "cap": "large",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "WELCORP",
+     "created": "2026-12-27",
+     "why": "September-quarter profit up about 14% and a record order book near ₹50,000 crore, with a new US order in December.",
+     "cap": "large",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "SHREEJISPG",
+     "created": "2026-12-27",
+     "why": "Sales rose 39% but profit fell 14% in the September quarter. Growth is real, margins are the worry. A 1:5 share split has been approved.",
+     "cap": "mid",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "TFCILTD",
+     "created": "2026-12-27",
+     "why": "No red flag on the list, but it is expensive for its quality: P/E about 46, return on equity near 10%, and promoters hold only 3.85%.",
+     "cap": "mid",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "SGMART",
+     "created": "2026-12-27",
+     "why": "September-quarter profit doubled although sales fell 8%. The share dropped about 25% in late November with no clear reason, which is a caution.",
+     "cap": "small",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "SSWL",
+     "created": "2026-12-27",
+     "why": "November sales up 34% and exports up 88% in value. Promoters hold 61% with nothing pledged.",
+     "cap": "small",
+     "budget": 2500.0
+    }
+   ],
+   "trades": [],
+   "realised": 0.0,
+   "fees": 0.0
+  },
+  "rules": {
+   "cash": 15000.0,
+   "positions": {},
+   "orders": [
+    {
+     "side": "BUY",
+     "symbol": "ATHERENERG",
+     "created": "2026-12-27",
+     "why": "Rules only",
+     "cap": "large",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "CUPID",
+     "created": "2026-12-27",
+     "why": "Rules only",
+     "cap": "large",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "SBC",
+     "created": "2026-12-27",
+     "why": "Rules only",
+     "cap": "mid",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "SHREEJISPG",
+     "created": "2026-12-27",
+     "why": "Rules only",
+     "cap": "mid",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "GCSL",
+     "created": "2026-12-27",
+     "why": "Rules only",
+     "cap": "small",
+     "budget": 2500.0
+    },
+    {
+     "side": "BUY",
+     "symbol": "SGMART",
+     "created": "2026-12-27",
+     "why": "Rules only",
+     "cap": "small",
+     "budget": 2500.0
+    }
+   ],
+   "trades": [],
+   "realised": 0.0,
+   "fees": 0.0
+  }
+ },
+ "curve": [],
+ "predictions": [
+  {
+   "symbol": "ATHERENERG",
+   "probability": 0.54,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  },
+  {
+   "symbol": "CUPID",
+   "probability": 0.45,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  },
+  {
+   "symbol": "WELCORP",
+   "probability": 0.54,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  },
+  {
+   "symbol": "SBC",
+   "probability": 0.46,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  },
+  {
+   "symbol": "SHREEJISPG",
+   "probability": 0.5,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  },
+  {
+   "symbol": "TFCILTD",
+   "probability": 0.5,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  },
+  {
+   "symbol": "GCSL",
+   "probability": 0.47,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  },
+  {
+   "symbol": "SGMART",
+   "probability": 0.51,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  },
+  {
+   "symbol": "SSWL",
+   "probability": 0.54,
+   "made": "2026-12-27",
+   "price_day": null,
+   "price": null,
+   "index": null,
+   "result": null
+  }
+ ],
+ "reviews": [
+  {
+   "day": "2026-12-27",
+   "symbol": "ATHERENERG",
+   "cap": "large",
+   "price": 2159.9,
+   "score": 2.98,
+   "ret_12m": 2.195,
+   "verdict": "approve",
+   "probability": 0.54,
+   "flags": [],
+   "reason": "First quarterly profit (₹1.26 crore, against a ₹154 crore loss a year earlier), and Hero MotoCorp has been raising its stake. Already up a lot, so expect big swings.",
+   "source": "https://www.business-standard.com/topic/ather-energy"
+  },
+  {
+   "day": "2026-12-27",
+   "symbol": "CUPID",
+   "cap": "large",
+   "price": 408.25,
+   "score": 2.69,
+   "ret_12m": 3.846,
+   "verdict": "veto",
+   "probability": 0.45,
+   "flags": [
+    "surveillance",
+    "extreme_pe"
+   ],
+   "reason": "On the exchanges' long-term surveillance list, with a P/E near 324. The promoter is buying, but the price is far ahead of profit.",
+   "source": "https://www.businesstoday.in/markets/stocks/story/cupids-aditya-kumar-halwasiya-raises-stake-again-multibagger-stock-surges-over-280-ytd-575199-2026-12-23"
+  },
+  {
+   "day": "2026-12-27",
+   "symbol": "WELCORP",
+   "cap": "large",
+   "price": 2317.5,
+   "score": 2.04,
+   "ret_12m": 1.882,
+   "verdict": "approve",
+   "probability": 0.54,
+   "flags": [],
+   "reason": "September-quarter profit up about 14% and a record order book near ₹50,000 crore, with a new US order in December.",
+   "source": "https://www.kotakneo.com/news/stocks/welspun-corp-shares-in-focus-after-q2-fy27-2027-results/"
+  },
+  {
+   "day": "2026-12-27",
+   "symbol": "SBC",
+   "cap": "mid",
+   "price": 78.9,
+   "score": 3.0,
+   "ret_12m": 1.77,
+   "verdict": "veto",
+   "probability": 0.46,
+   "flags": [
+    "pledge"
+   ],
+   "reason": "Promoters have pledged 41.6% of their shares, above the 25% limit. The P/E is about 84.",
+   "source": "https://www.screener.in/company/SBC/consolidated/"
+  },
+  {
+   "day": "2026-12-27",
+   "symbol": "SHREEJISPG",
+   "cap": "mid",
+   "price": 911.25,
+   "score": 3.0,
+   "ret_12m": 1.754,
+   "verdict": "approve",
+   "probability": 0.5,
+   "flags": [],
+   "reason": "Sales rose 39% but profit fell 14% in the September quarter. Growth is real, margins are the worry. A 1:5 share split has been approved.",
+   "source": "https://www.jmfinancialservices.in/market-news-and-insights/1750682"
+  },
+  {
+   "day": "2026-12-27",
+   "symbol": "TFCILTD",
+   "cap": "mid",
+   "price": 160.44,
+   "score": 2.71,
+   "ret_12m": 1.482,
+   "verdict": "approve",
+   "probability": 0.5,
+   "flags": [],
+   "reason": "No red flag on the list, but it is expensive for its quality: P/E about 46, return on equity near 10%, and promoters hold only 3.85%.",
+   "source": "https://www.screener.in/company/TFCILTD/"
+  },
+  {
+   "day": "2026-12-27",
+   "symbol": "GCSL",
+   "cap": "small",
+   "price": 855.0,
+   "score": 2.68,
+   "ret_12m": 1.314,
+   "verdict": "veto",
+   "probability": 0.47,
+   "flags": [
+    "no_information"
+   ],
+   "reason": "I could not find reliable recent news or results on this small company, and the price has roughly doubled since July. Too little to judge.",
+   "source": ""
+  },
+  {
+   "day": "2026-12-27",
+   "symbol": "SGMART",
+   "cap": "small",
+   "price": 792.3,
+   "score": 2.55,
+   "ret_12m": 1.345,
+   "verdict": "approve",
+   "probability": 0.51,
+   "flags": [],
+   "reason": "September-quarter profit doubled although sales fell 8%. The share dropped about 25% in late November with no clear reason, which is a caution.",
+   "source": "https://www.jmfinancialservices.in/market-news-and-insights/1740238"
+  },
+  {
+   "day": "2026-12-27",
+   "symbol": "SSWL",
+   "cap": "small",
+   "price": 445.9,
+   "score": 2.55,
+   "ret_12m": 1.315,
+   "verdict": "approve",
+   "probability": 0.54,
+   "flags": [],
+   "reason": "November sales up 34% and exports up 88% in value. Promoters hold 61% with nothing pledged.",
+   "source": "https://www.autocarpro.in/news/steel-strips-wheels-reports-34-percent-revenue-growth-in-november-2026-136255"
+  }
+ ],
+ "log": [
+  {
+   "day": "2026-12-27",
+   "text": "Fund opened with ₹15,000 of paper money. First stock review was done by Claude in chat, so it cost the AI wallet nothing."
+  },
+  {
+   "day": "2026-12-27",
+   "text": "Monthly review: AI checked 9 stocks, approved 6."
+  }
+ ],
+ "wallet": {
+  "spent": 0.0112623,
+  "calls": 1,
+  "tokens": 367,
+  "status": "on"
+ },
+ "scan": {
+  "items": [],
+  "last": null
+ }
+}

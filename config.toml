@@ -1,0 +1,33 @@
+# Everything you may want to change is here.
+[fund]
+capital = 15000            # paper rupees
+target_annual = 0.12       # the pass mark: 12% a year
+mode = "paper"             # "paper" is the only mode built. There is no live-order code in this project.
+
+[rules]
+universe_size = 500        # most-traded stocks to consider
+slots = { large = 2, mid = 2, small = 2 }
+buy_percentile = 0.80      # buy only from the strongest 20%
+keep_percentile = 0.70     # sell when it falls out of the strongest 30%
+trail_stop = 0.25          # sell if it falls 25% from its highest close since buying
+market_filter = true       # no new buys while the Nifty 500 is below its 200-day average
+shortlist_per_cap = 3      # how many names per cap group the AI reviews
+
+[predictions]
+horizon_days = 21          # trading days until a prediction is marked right or wrong
+
+[ai]
+model = "gemini-3.5-flash-lite"
+seed_credit = 100.0        # rupees, one time. After this, the AI must be paid for from profit
+usd_inr = 93.0
+price_in = 0.30            # USD per 1M input tokens (list price, charged even on the free tier)
+price_out = 2.50           # USD per 1M output tokens
+max_headlines = 8
+
+[scan]                      # daily scan of NSE corporate announcements
+enabled = true             # false stops new scans. Blocks already set still run out on their own date
+max_ai_items = 10          # filings a day sent to the AI, in one call
+block_days = 90            # calendar days a red-flag stock is closed to new buys
+
+[data]
+source = "yahoo"           # "yahoo" (daily, free) or "github" (free NSE copy, updated about weekly)
