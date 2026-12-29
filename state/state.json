@@ -1,206 +1,225 @@
 {
  "started": "2026-12-27",
- "last_day": "2026-12-24",
+ "last_day": "2026-12-28",
  "last_review": "2026-12-27",
  "capital": 15000.0,
- "index_start": null,
+ "index_start": 23664.05078125,
  "books": {
   "agent": {
-   "cash": 14999.9887377,
-   "positions": {},
-   "orders": [
-    {
-     "side": "BUY",
-     "symbol": "ATHERENERG",
-     "created": "2026-12-27",
-     "why": "First quarterly profit (₹1.26 crore, against a ₹154 crore loss a year earlier), and Hero MotoCorp has been raising its stake. Already up a lot, so expect big swings.",
+   "cash": 1418.9907197597279,
+   "positions": {
+    "ATHERENERG": {
+     "qty": 1,
+     "cost": 2165.328772782983,
      "cap": "large",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 2160.60009765625,
+     "last": 2160.0,
+     "why": "First quarterly profit (₹1.26 crore, against a ₹154 crore loss a year earlier), and Hero MotoCorp has been raising its stake. Already up a lot, so expect big swings."
     },
-    {
-     "side": "BUY",
-     "symbol": "WELCORP",
-     "created": "2026-12-27",
-     "why": "September-quarter profit up about 14% and a record order book near ₹50,000 crore, with a new US order in December.",
+    "WELCORP": {
+     "qty": 1,
+     "cost": 2270.9593526579956,
      "cap": "large",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 2294.199951171875,
+     "last": 2294.199951171875,
+     "why": "September-quarter profit up about 14% and a record order book near ₹50,000 crore, with a new US order in December."
     },
-    {
-     "side": "BUY",
-     "symbol": "SHREEJISPG",
-     "created": "2026-12-27",
-     "why": "Sales rose 39% but profit fell 14% in the September quarter. Growth is real, margins are the worry. A 1:5 share split has been approved.",
+    "SHREEJISPG": {
+     "qty": 2,
+     "cost": 1893.621005768793,
      "cap": "mid",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 943.7999877929688,
+     "last": 844.5,
+     "why": "Sales rose 39% but profit fell 14% in the September quarter. Growth is real, margins are the worry. A 1:5 share split has been approved."
     },
-    {
-     "side": "BUY",
-     "symbol": "TFCILTD",
-     "created": "2026-12-27",
-     "why": "No red flag on the list, but it is expensive for its quality: P/E about 46, return on equity near 10%, and promoters hold only 3.85%.",
+    "TFCILTD": {
+     "qty": 15,
+     "cost": 2437.75116737316,
      "cap": "mid",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 162.0,
+     "last": 161.0500030517578,
+     "why": "No red flag on the list, but it is expensive for its quality: P/E about 46, return on equity near 10%, and promoters hold only 3.85%."
     },
-    {
-     "side": "BUY",
-     "symbol": "SGMART",
-     "created": "2026-12-27",
-     "why": "September-quarter profit doubled although sales fell 8%. The share dropped about 25% in late November with no clear reason, which is a caution.",
+    "SGMART": {
+     "qty": 3,
+     "cost": 2418.9447365238475,
      "cap": "small",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 802.5,
+     "last": 802.5,
+     "why": "September-quarter profit doubled although sales fell 8%. The share dropped about 25% in late November with no clear reason, which is a caution."
     },
-    {
-     "side": "BUY",
-     "symbol": "SSWL",
-     "created": "2026-12-27",
-     "why": "November sales up 34% and exports up 88% in value. Promoters hold 61% with nothing pledged.",
+    "SSWL": {
+     "qty": 5,
+     "cost": 2394.116447333492,
      "cap": "small",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 486.5,
+     "last": 486.5,
+     "why": "November sales up 34% and exports up 88% in value. Promoters hold 61% with nothing pledged."
     }
-   ],
+   },
+   "orders": [],
    "trades": [],
    "realised": 0.0,
-   "fees": 0.0
+   "fees": 16.106704974451578
   },
   "rules": {
-   "cash": 15000.0,
-   "positions": {},
-   "orders": [
-    {
-     "side": "BUY",
-     "symbol": "ATHERENERG",
-     "created": "2026-12-27",
-     "why": "Rules only",
+   "cash": 1872.0476277607295,
+   "positions": {
+    "ATHERENERG": {
+     "qty": 1,
+     "cost": 2165.328772782983,
      "cap": "large",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 2160.60009765625,
+     "last": 2160.0,
+     "why": "Rules only"
     },
-    {
-     "side": "BUY",
-     "symbol": "CUPID",
-     "created": "2026-12-27",
-     "why": "Rules only",
+    "CUPID": {
+     "qty": 6,
+     "cost": 2417.2788872952715,
      "cap": "large",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 402.0,
+     "last": 373.6499938964844,
+     "why": "Rules only"
     },
-    {
-     "side": "BUY",
-     "symbol": "SBC",
-     "created": "2026-12-27",
-     "why": "Rules only",
+    "SBC": {
+     "qty": 31,
+     "cost": 2459.9216140759754,
      "cap": "mid",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 79.0999984741211,
+     "last": 77.05999755859375,
+     "why": "Rules only"
     },
-    {
-     "side": "BUY",
-     "symbol": "SHREEJISPG",
-     "created": "2026-12-27",
-     "why": "Rules only",
+    "SHREEJISPG": {
+     "qty": 2,
+     "cost": 1893.621005768793,
      "cap": "mid",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 943.7999877929688,
+     "last": 844.5,
+     "why": "Rules only"
     },
-    {
-     "side": "BUY",
-     "symbol": "GCSL",
-     "created": "2026-12-27",
-     "why": "Rules only",
+    "GCSL": {
+     "qty": 2,
+     "cost": 1772.8573557924005,
      "cap": "small",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 881.8499755859375,
+     "last": 703.0499877929688,
+     "why": "Rules only"
     },
-    {
-     "side": "BUY",
-     "symbol": "SGMART",
-     "created": "2026-12-27",
-     "why": "Rules only",
+    "SGMART": {
+     "qty": 3,
+     "cost": 2418.9447365238475,
      "cap": "small",
-     "budget": 2500.0
+     "date": "2026-12-28",
+     "peak": 802.5,
+     "last": 802.5,
+     "why": "Rules only"
     }
-   ],
+   },
+   "orders": [],
    "trades": [],
    "realised": 0.0,
-   "fees": 0.0
+   "fees": 15.569721833387847
   }
  },
- "curve": [],
+ "curve": [
+  {
+   "day": "2026-12-28",
+   "agent": 14817.94,
+   "rules": 14165.41,
+   "index": 15046.43
+  }
+ ],
  "predictions": [
   {
    "symbol": "ATHERENERG",
    "probability": 0.54,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 2160.0,
+   "index": 23737.30078125,
    "result": null
   },
   {
    "symbol": "CUPID",
    "probability": 0.45,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 373.6499938964844,
+   "index": 23737.30078125,
    "result": null
   },
   {
    "symbol": "WELCORP",
    "probability": 0.54,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 2294.199951171875,
+   "index": 23737.30078125,
    "result": null
   },
   {
    "symbol": "SBC",
    "probability": 0.46,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 77.05999755859375,
+   "index": 23737.30078125,
    "result": null
   },
   {
    "symbol": "SHREEJISPG",
    "probability": 0.5,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 844.5,
+   "index": 23737.30078125,
    "result": null
   },
   {
    "symbol": "TFCILTD",
    "probability": 0.5,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 161.0500030517578,
+   "index": 23737.30078125,
    "result": null
   },
   {
    "symbol": "GCSL",
    "probability": 0.47,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 703.0499877929688,
+   "index": 23737.30078125,
    "result": null
   },
   {
    "symbol": "SGMART",
    "probability": 0.51,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 802.5,
+   "index": 23737.30078125,
    "result": null
   },
   {
    "symbol": "SSWL",
    "probability": 0.54,
    "made": "2026-12-27",
-   "price_day": null,
-   "price": null,
-   "index": null,
+   "price_day": "2026-12-28",
+   "price": 486.5,
+   "index": 23737.30078125,
    "result": null
   }
  ],
@@ -341,13 +360,18 @@
   }
  ],
  "wallet": {
-  "spent": 0.0112623,
-  "calls": 1,
-  "tokens": 367,
+  "spent": 0.2877978,
+  "calls": 2,
+  "tokens": 3070,
   "status": "on"
  },
  "scan": {
   "items": [],
-  "last": null
+  "last": {
+   "day": "2026-12-28",
+   "ok": true,
+   "read": 8,
+   "picked": 0
+  }
  }
 }
