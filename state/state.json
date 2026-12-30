@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27",
- "last_day": "2026-12-28",
+ "last_day": "2026-12-29",
  "last_review": "2026-12-27",
  "capital": 15000.0,
  "index_start": 23664.05078125,
  "books": {
   "agent": {
-   "cash": 1418.9907197597279,
+   "cash": 1418.6396819597278,
    "positions": {
     "ATHERENERG": {
      "qty": 1,
@@ -22,8 +22,8 @@
      "cost": 2270.9593526579956,
      "cap": "large",
      "date": "2026-12-28",
-     "peak": 2294.199951171875,
-     "last": 2294.199951171875,
+     "peak": 2353.0,
+     "last": 2353.0,
      "why": "September-quarter profit up about 14% and a record order book near ₹50,000 crore, with a new US order in December."
     },
     "SHREEJISPG": {
@@ -32,7 +32,7 @@
      "cap": "mid",
      "date": "2026-12-28",
      "peak": 943.7999877929688,
-     "last": 844.5,
+     "last": 760.0499877929688,
      "why": "Sales rose 39% but profit fell 14% in the September quarter. Growth is real, margins are the worry. A 1:5 share split has been approved."
     },
     "TFCILTD": {
@@ -41,7 +41,7 @@
      "cap": "mid",
      "date": "2026-12-28",
      "peak": 162.0,
-     "last": 161.0500030517578,
+     "last": 155.66000366210938,
      "why": "No red flag on the list, but it is expensive for its quality: P/E about 46, return on equity near 10%, and promoters hold only 3.85%."
     },
     "SGMART": {
@@ -50,7 +50,7 @@
      "cap": "small",
      "date": "2026-12-28",
      "peak": 802.5,
-     "last": 802.5,
+     "last": 801.4000244140625,
      "why": "September-quarter profit doubled although sales fell 8%. The share dropped about 25% in late November with no clear reason, which is a caution."
     },
     "SSWL": {
@@ -59,11 +59,20 @@
      "cap": "small",
      "date": "2026-12-28",
      "peak": 486.5,
-     "last": 486.5,
+     "last": 474.0,
      "why": "November sales up 34% and exports up 88% in value. Promoters hold 61% with nothing pledged."
     }
    },
-   "orders": [],
+   "orders": [
+    {
+     "side": "SELL",
+     "symbol": "ATHERENERG",
+     "created": "2026-12-29",
+     "why": "AI red flag: Ather Energy was placed under the long-term Additional Surveillance Measure (ASM-I) by the NSE.",
+     "cap": null,
+     "budget": null
+    }
+   ],
    "trades": [],
    "realised": 0.0,
    "fees": 16.106704974451578
@@ -86,7 +95,7 @@
      "cap": "large",
      "date": "2026-12-28",
      "peak": 402.0,
-     "last": 373.6499938964844,
+     "last": 379.29998779296875,
      "why": "Rules only"
     },
     "SBC": {
@@ -95,7 +104,7 @@
      "cap": "mid",
      "date": "2026-12-28",
      "peak": 79.0999984741211,
-     "last": 77.05999755859375,
+     "last": 78.38999938964844,
      "why": "Rules only"
     },
     "SHREEJISPG": {
@@ -104,7 +113,7 @@
      "cap": "mid",
      "date": "2026-12-28",
      "peak": 943.7999877929688,
-     "last": 844.5,
+     "last": 760.0499877929688,
      "why": "Rules only"
     },
     "GCSL": {
@@ -113,7 +122,7 @@
      "cap": "small",
      "date": "2026-12-28",
      "peak": 881.8499755859375,
-     "last": 703.0499877929688,
+     "last": 562.4500122070312,
      "why": "Rules only"
     },
     "SGMART": {
@@ -122,11 +131,20 @@
      "cap": "small",
      "date": "2026-12-28",
      "peak": 802.5,
-     "last": 802.5,
+     "last": 801.4000244140625,
      "why": "Rules only"
     }
    },
-   "orders": [],
+   "orders": [
+    {
+     "side": "SELL",
+     "symbol": "GCSL",
+     "created": "2026-12-29",
+     "why": "Fell 25% from its high",
+     "cap": null,
+     "budget": null
+    }
+   ],
    "trades": [],
    "realised": 0.0,
    "fees": 15.569721833387847
@@ -138,6 +156,12 @@
    "agent": 14817.94,
    "rules": 14165.41,
    "index": 15046.43
+  },
+  {
+   "day": "2026-12-29",
+   "agent": 14560.84,
+   "rules": 13787.14,
+   "index": 14995.4
   }
  ],
  "predictions": [
@@ -357,20 +381,24 @@
   {
    "day": "2026-12-27",
    "text": "Monthly review: AI checked 9 stocks, approved 6."
+  },
+  {
+   "day": "2026-12-29",
+   "text": "AI asked to sell ATHERENERG: Ather Energy was placed under the long-term Additional Surveillance Measure (ASM-I) by the NSE."
   }
  ],
  "wallet": {
-  "spent": 0.2877978,
-  "calls": 2,
-  "tokens": 3070,
+  "spent": 0.6388356,
+  "calls": 3,
+  "tokens": 7116,
   "status": "on"
  },
  "scan": {
   "items": [],
   "last": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "ok": true,
-   "read": 8,
+   "read": 5,
    "picked": 0
   }
  }
