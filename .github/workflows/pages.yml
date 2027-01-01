@@ -1,0 +1,33 @@
+name: Publish dashboards
+# The repo has one web page site, so both dashboards are always published together.
+on:
+  workflow_call:             # used by both daily workflows
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["docs/**", "intraday-agent/docs/**", ".github/workflows/pages.yml"]
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency: pages
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }          # the newest saved results, not the commit that started the run
+      - run: |
+          mkdir site
+          cp -r docs/. site/
+          cp intraday-agent/docs/intraday.html site/intraday.html
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: site }
+      - id: pages
+        uses: actions/deploy-pages@v5

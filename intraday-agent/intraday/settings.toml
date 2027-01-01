@@ -1,0 +1,67 @@
+# Fixed rules. Do not tune these to make past results look better.
+
+[funds]
+start_rupees = 15000.0
+compare_rupees = 5000.0          # every shortlisted stock is also measured with this amount
+
+[session]                        # India time
+open = "09:15"
+decide = "09:30"                 # opening range ends, AI decides, entries may begin
+last_entry = "11:30"             # no entry at or after this time
+close_all = "15:10"
+run_after = "16:00"              # today counts as finished only after this
+
+[screen]
+volume_days = 14
+min_relative_volume = 1.5
+max_price = 5000.0
+min_normal_turnover = 20000000.0 # Rs 2 crore, average for 9:15-9:30
+shortlist = 8
+
+[limits]
+max_trades_per_day = 3
+risk_per_trade = 0.005           # planned loss at the stop, including slippage and charges
+max_fund_share = 0.333333333
+day_loss_stop = 0.015
+fund_loss_stop = 0.20            # measured from the starting Rs 15,000
+catch_up_days = 5
+
+# Checked 2027-01-01 against https://zerodha.com/charges/ (equity intraday, NSE): no changes.
+# NSE also levies an IPFT fee of Rs 0.01 per crore (about Rs 0.00001 on a Rs 5,000 trade); left out.
+[costs]
+slippage = 0.0005
+brokerage_rate = 0.0003
+brokerage_cap = 20.0
+stt_sell = 0.00025
+exchange = 0.0000307
+sebi = 0.000001
+stamp_buy = 0.00003
+gst = 0.18
+
+# Checked 2027-01-01 against https://ai.google.dev/gemini-api/docs/pricing
+# gemini-3.5-flash-lite: stable, no shutdown date announced. Output price includes thinking tokens.
+[ai]
+model = "gemini-3.5-flash-lite"
+usd_per_million_input = 0.30
+usd_per_million_output = 2.50
+rupees_per_usd = 93.53           # ECB reference rate, 2026-12-31
+credit_rupees = 100.0
+approve_at = 0.50
+thinking_level = "medium"
+max_output_tokens = 8192
+timeout_seconds = 120
+
+[news]
+max_age_days = 3
+per_stock = 5
+
+[data]
+benchmark = "^NSEI"
+first_batch = 60
+retry_batches = [20, 5]          # dropped tickers only, in smaller and smaller batches
+retry_pause_seconds = 3
+min_share = 0.5
+
+[proof]
+days = 120
+ai_trades = 150

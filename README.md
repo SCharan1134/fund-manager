@@ -15,7 +15,7 @@ Missed days are caught up on the next run. `python -m pytest tests` checks the c
 ## Run it free without your laptop
 Push this folder to a GitHub repo and add the secret `GEMINI_API_KEY` (Settings, Secrets and variables, Actions).
 `.github/workflows/daily.yml` then runs it at about 8:17 pm IST, Monday to Friday, and saves the new dashboard in the repo.
-It then publishes the `docs` folder with GitHub Pages. Turn that on once: Settings, Pages, Source, GitHub Actions. On a free GitHub account the repo must be public. Anyone with the link can see the page.
+It then publishes the dashboards with GitHub Pages (`.github/workflows/pages.yml`): this fund on the front page, and the separate project in `intraday-agent` at `/intraday.html`. Turn that on once: Settings, Pages, Source, GitHub Actions. On a free GitHub account the repo must be public. Anyone with the link can see the page.
 
 ## How it decides
 | Step | Who | What |
