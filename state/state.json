@@ -1,12 +1,12 @@
 {
  "started": "2026-12-27",
- "last_day": "2026-12-30",
+ "last_day": "2026-12-31",
  "last_review": "2026-12-27",
  "capital": 15000.0,
  "index_start": 23664.05078125,
  "books": {
   "agent": {
-   "cash": 3558.6442783966877,
+   "cash": 3558.2319442966877,
    "positions": {
     "WELCORP": {
      "qty": 1,
@@ -14,7 +14,7 @@
      "cap": "large",
      "date": "2026-12-28",
      "peak": 2379.800048828125,
-     "last": 2379.800048828125,
+     "last": 2345.0,
      "why": "September-quarter profit up about 14% and a record order book near ₹50,000 crore, with a new US order in December."
     },
     "SHREEJISPG": {
@@ -23,7 +23,7 @@
      "cap": "mid",
      "date": "2026-12-28",
      "peak": 943.7999877929688,
-     "last": 722.0499877929688,
+     "last": 685.9500122070312,
      "why": "Sales rose 39% but profit fell 14% in the September quarter. Growth is real, margins are the worry. A 1:5 share split has been approved."
     },
     "TFCILTD": {
@@ -32,7 +32,7 @@
      "cap": "mid",
      "date": "2026-12-28",
      "peak": 162.0,
-     "last": 124.87000274658203,
+     "last": 99.9000015258789,
      "why": "No red flag on the list, but it is expensive for its quality: P/E about 46, return on equity near 10%, and promoters hold only 3.85%."
     },
     "SGMART": {
@@ -41,7 +41,7 @@
      "cap": "small",
      "date": "2026-12-28",
      "peak": 802.5,
-     "last": 800.2000122070312,
+     "last": 794.75,
      "why": "September-quarter profit doubled although sales fell 8%. The share dropped about 25% in late November with no clear reason, which is a caution."
     },
     "SSWL": {
@@ -50,11 +50,28 @@
      "cap": "small",
      "date": "2026-12-28",
      "peak": 486.5,
-     "last": 467.20001220703125,
+     "last": 472.04998779296875,
      "why": "November sales up 34% and exports up 88% in value. Promoters hold 61% with nothing pledged."
     }
    },
-   "orders": [],
+   "orders": [
+    {
+     "side": "SELL",
+     "symbol": "SHREEJISPG",
+     "created": "2026-12-31",
+     "why": "Fell 25% from its high",
+     "cap": null,
+     "budget": null
+    },
+    {
+     "side": "SELL",
+     "symbol": "TFCILTD",
+     "created": "2026-12-31",
+     "why": "Fell 25% from its high",
+     "cap": null,
+     "budget": null
+    }
+   ],
    "trades": [
     {
      "symbol": "ATHERENERG",
@@ -72,7 +89,7 @@
    "fees": 33.68526113749158
   },
   "rules": {
-   "cash": 2921.3220434384093,
+   "cash": 4654.414325661721,
    "positions": {
     "ATHERENERG": {
      "qty": 1,
@@ -80,16 +97,7 @@
      "cap": "large",
      "date": "2026-12-28",
      "peak": 2160.60009765625,
-     "last": 2100.0,
-     "why": "Rules only"
-    },
-    "CUPID": {
-     "qty": 6,
-     "cost": 2417.2788872952715,
-     "cap": "large",
-     "date": "2026-12-28",
-     "peak": 402.0,
-     "last": 292.04998779296875,
+     "last": 2097.699951171875,
      "why": "Rules only"
     },
     "SBC": {
@@ -98,7 +106,7 @@
      "cap": "mid",
      "date": "2026-12-28",
      "peak": 79.0999984741211,
-     "last": 65.19000244140625,
+     "last": 58.81999969482422,
      "why": "Rules only"
     },
     "SHREEJISPG": {
@@ -107,7 +115,7 @@
      "cap": "mid",
      "date": "2026-12-28",
      "peak": 943.7999877929688,
-     "last": 722.0499877929688,
+     "last": 685.9500122070312,
      "why": "Rules only"
     },
     "SGMART": {
@@ -116,15 +124,23 @@
      "cap": "small",
      "date": "2026-12-28",
      "peak": 802.5,
-     "last": 800.2000122070312,
+     "last": 794.75,
      "why": "Rules only"
     }
    },
    "orders": [
     {
      "side": "SELL",
-     "symbol": "CUPID",
-     "created": "2026-12-30",
+     "symbol": "SBC",
+     "created": "2026-12-31",
+     "why": "Fell 25% from its high",
+     "cap": null,
+     "budget": null
+    },
+    {
+     "side": "SELL",
+     "symbol": "SHREEJISPG",
+     "created": "2026-12-31",
      "why": "Fell 25% from its high",
      "cap": null,
      "budget": null
@@ -141,10 +157,21 @@
      "got": 1049.27,
      "pnl": -723.58,
      "why": "Fell 25% from its high"
+    },
+    {
+     "symbol": "CUPID",
+     "cap": "large",
+     "bought": "2026-12-28",
+     "sold": "2026-12-31",
+     "qty": 6,
+     "cost": 2417.28,
+     "got": 1733.09,
+     "pnl": -684.19,
+     "why": "Fell 25% from its high"
     }
    ],
-   "realised": -723.5829401147205,
-   "fees": 32.01530615570785
+   "realised": -1407.76954518668,
+   "fees": 49.17102393239585
   }
  },
  "curve": [
@@ -165,6 +192,12 @@
    "agent": 13992.19,
    "rules": 12639.21,
    "index": 14859.91
+  },
+  {
+   "day": "2026-12-31",
+   "agent": 13518.13,
+   "rules": 12331.68,
+   "index": 14986.56
   }
  ],
  "predictions": [
@@ -388,21 +421,23 @@
   {
    "day": "2026-12-29",
    "text": "AI asked to sell ATHERENERG: Ather Energy was placed under the long-term Additional Surveillance Measure (ASM-I) by the NSE."
+  },
+  {
+   "day": "2026-12-31",
+   "text": "NSE announcements could not be read today (ValueError). The rest of the run went on as normal."
   }
  ],
  "wallet": {
-  "spent": 0.895683,
-  "calls": 4,
-  "tokens": 10118,
+  "spent": 1.3080171,
+  "calls": 5,
+  "tokens": 15261,
   "status": "on"
  },
  "scan": {
   "items": [],
   "last": {
-   "day": "2026-12-30",
-   "ok": true,
-   "read": 16,
-   "picked": 0
+   "day": "2026-12-31",
+   "ok": false
   }
  }
 }
